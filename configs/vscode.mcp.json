@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "captaindns": {
+      "type": "http",
+      "url": "https://mcp.captaindns.com/mcp"
+    }
+  }
+}
