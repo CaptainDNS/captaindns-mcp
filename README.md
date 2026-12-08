@@ -1,5 +1,8 @@
 # CaptainDNS MCP server
 
+[![CaptainDNS MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.captaindns/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.captaindns/mcp)
+[![MCP Registry: com.captaindns/mcp](https://img.shields.io/badge/MCP_Registry-com.captaindns%2Fmcp-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.captaindns/mcp)
+
 CaptainDNS runs a public, hosted MCP server that lets Claude, ChatGPT, Cursor and other AI assistants call 37 DNS, email authentication (SPF, DKIM, DMARC) and web security checks. Add one URL to your client, then ask your question in plain language.
 
 **Server URL:** `https://mcp.captaindns.com/mcp` (Streamable HTTP)
